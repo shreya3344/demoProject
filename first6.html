@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Registration Form</title>
+</head>
+<body>
+    <h2><b>User Registration Form</b></h2>
+
+    <form>
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female">Female</label><br>
+        <input type="radio" id="other" name="gender" value="other" required>
+        <label for="other">Other</label><br><br>
+
+        <label>Interests:</label><br>
+        <input type="checkbox" id="sports" name="interests" value="sports">
+        <label for="sports">Sports</label><br>
+        <input type="checkbox" id="music" name="interests" value="music">
+        <label for="music">Music</label><br>
+        <input type="checkbox" id="reading" name="interests" value="reading">
+        <label for="reading">Reading</label><br><br>
+
+        <label for="country">Country:</label><br>
+        <select id="country" name="country" required>
+            <option value="" disabled selected>--Select your country--</option>
+            <option value="usa">United States</option>
+            <option value="uk">United Kingdom</option>
+            <option value="canada">Canada</option>
+            <option value="australia">Australia</option>
+        </select><br><br>
+
+        <input type="submit" value="Register">
+    </form>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Feedback Form</title>
+</head>
+<body>
+
+    <h2><b>Website Feedback Form</b></h2>
+
+    <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label>Rate your experience (1 = Poor, 5 = Excellent):</label><br>
+        <input type="radio" id="rate1" name="rating" value="1" required>
+        <label for="rate1">1</label><br>
+        <input type="radio" id="rate2" name="rating" value="2" required>
+        <label for="rate2">2</label><br>
+        <input type="radio" id="rate3" name="rating" value="3" required>
+        <label for="rate3">3</label><br>
+        <input type="radio" id="rate4" name="rating" value="4" required>
+        <label for="rate4">4</label><br>
+        <input type="radio" id="rate5" name="rating" value="5" required>
+        <label for="rate5">5</label><br><br>
+
+        <label for="feedback">Your Feedback:</label><br>
+        <textarea id="feedback" name="feedback" rows="4" cols="40" placeholder="Write your comments here..."></textarea><br><br>
+
+        <label>Would you recommend this site to others?</label><br>
+        <input type="checkbox" id="recommend" name="recommend" value="yes">
+        <label for="recommend">Yes</label><br><br>
+
+        <input type="submit" value="Send Feedback">
+    </form>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Event Registration Form</title>
+  <style>
+    :root{
+      --bg: #fafafa;
+      --box-border: #cfcfcf;
+      --label-color: #222;
+      --muted: #666;
+      --accent: #0b63b6;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      margin: 24px;
+      background: var(--bg);
+      color: var(--label-color);
+      font-size: 14px;
+    }
+
+    h1{
+      font-size: 20px;
+      margin: 0 0 8px 0;
+    }
+
+    p.lead{
+      margin: 0 0 20px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    form{
+      max-width: 980px;
+    }
+
+    .section{
+      border: 1px solid var(--box-border);
+      padding: 18px;
+      margin: 18px 0;
+      background: #fff;
+      box-sizing: border-box;
+    }
+
+    .section legend{
+      font-weight: bold;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .row{
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .col{
+      min-width: 200px;
+      flex: 1 1 220px;
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 10px;
+    }
+
+    label{
+      font-size: 12px;
+      margin-bottom: 6px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    select,
+    textarea{
+      border: 1px solid var(--box-border);
+      padding: 6px 8px;
+      font-size: 13px;
+      border-radius: 2px;
+      background: #fff;
+      outline: none;
+      box-sizing: border-box;
+    }
+
+    textarea{ min-height: 80px; resize: vertical; }
+
+    .checkboxes{
+      display:flex;
+      flex-direction: column;
+      gap:6px;
+      margin-top:6px;
+    }
+
+    .small{
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .terms-row{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      margin: 12px 0;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:8px 12px;
+      border:1px solid var(--box-border);
+      background:#fff;
+      cursor:pointer;
+      font-size:13px;
+      border-radius:3px;
+    }
+
+    .note{
+      font-size:12px;
+      color:var(--muted);
+      margin-top:6px;
+    }
+
+    /* Make layout visually similar to screenshot: wide single column boxes and larger whitespace */
+    @media(min-width:900px){
+      .personal .row > .col:first-child{ flex: 0 0 320px; }
+      .address .row > .col:first-child{ flex: 0 0 420px; }
+    }
+  </style>
+</head>
+<body>
+  <form id="regForm" action="#" method="post" onsubmit="return onSubmit(event)">
+    <h1>Event Registration Form</h1>
+    <p class="lead">Please fill out the form below to register for the event.</p>
+
+    <!-- Personal Information -->
+    <fieldset class="section personal" aria-labelledby="personalLegend">
+      <legend id="personalLegend">Personal Information</legend>
+
+      <div class="row">
+        <div class="col">
+          <label for="fullname">Full Name:</label>
+          <input id="fullname" name="fullname" type="text" placeholder="John Doe" required>
+        </div>
+
+        <div class="col">
+          <label for="email">Email Address:</label>
+          <input id="email" name="email" type="email" placeholder="john@domain.com" required>
+        </div>
+
+        <div class="col">
+          <label for="phone">Phone Number:</label>
+          <input id="phone" name="phone" type="tel" placeholder="(123) 456-7890">
+        </div>
+
+        <div class="col" style="max-width:160px;">
+          <label for="dob">Date of Birth:</label>
+          <input id="dob" name="dob" type="date">
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- Address Information -->
+    <fieldset class="section address" aria-labelledby="addressLegend">
+      <legend id="addressLegend">Address Information</legend>
+
+      <div class="row">
+        <div class="col" style="flex-basis:100%;">
+          <label for="street">Street Address:</label>
+          <input id="street" name="street" type="text" placeholder="123 Main St">
+        </div>
+
+        <div class="col">
+          <label for="city">City:</label>
+          <input id="city" name="city" type="text">
+        </div>
+
+        <div class="col">
+          <label for="state">State/Province:</label>
+          <input id="state" name="state" type="text">
+        </div>
+
+        <div class="col">
+          <label for="zip">ZIP/Postal Code:</label>
+          <input id="zip" name="zip" type="text">
+        </div>
+
+        <div class="col" style="max-width:260px;">
+          <label for="country">Country:</label>
+          <select id="country" name="country">
+            <option value="">-- Select Country --</option>
+            <option>India</option>
+            <option>United States</option>
+            <option>United Kingdom</option>
+            <option>Canada</option>
+            <option>Australia</option>
+          </select>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- Event Preferences -->
+    <fieldset class="section" aria-labelledby="prefLegend">
+      <legend id="prefLegend">Event Preferences</legend>
+
+      <div class="row">
+        <div class="col" style="flex-basis:340px;">
+          <label>Select the sessions you would like to attend:</label>
+          <div class="checkboxes" role="group" aria-label="sessions">
+            <label><input type="checkbox" name="sessions" value="keynote"> Keynote Address</label>
+            <label><input type="checkbox" name="sessions" value="workshop"> Workshop: Advanced Techniques</label>
+            <label><input type="checkbox" name="sessions" value="network"> Networking Event</label>
+            <label><input type="checkbox" name="sessions" value="panel"> Panel Discussion: Industry Trends</label>
+          </div>
+        </div>
+
+        <div class="col" style="flex-basis:360px;">
+          <label for="diet">Dietary Restrictions:</label>
+          <textarea id="diet" name="diet" placeholder="Please mention any dietary restrictions (if applicable)..."></textarea>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- Emergency Contact -->
+    <fieldset class="section" aria-labelledby="emLegend">
+      <legend id="emLegend">Emergency Contact Information</legend>
+
+      <div class="row">
+        <div class="col">
+          <label for="emname">Emergency Contact Name:</label>
+          <input id="emname" name="emname" type="text" placeholder="Jane Doe">
+        </div>
+
+        <div class="col">
+          <label for="emphone">Emergency Contact Phone Number:</label>
+          <input id="emphone" name="emphone" type="tel" placeholder="(123) 456-7890">
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- Payment Information -->
+    <fieldset class="section" aria-labelledby="payLegend">
+      <legend id="payLegend">Payment Information</legend>
+
+      <div class="row">
+        <div class="col" style="max-width:260px;">
+          <label for="method">Select Payment Method:</label>
+          <select id="method" name="method">
+            <option value="">-- Select Payment Method --</option>
+            <option>Credit Card</option>
+            <option>Debit Card</option>
+            <option>Net Banking</option>
+            <option>UPI</option>
+          </select>
+        </div>
+
+        <div class="col" style="flex-basis:360px;">
+          <label for="card">Credit Card Number (if applicable):</label>
+          <input id="card" name="card" type="text" placeholder="1234 5678 9012 3456">
+        </div>
+
+        <div class="col" style="max-width:140px;">
+          <label for="exp">Expiration Date:</label>
+          <input id="exp" name="exp" type="month">
+        </div>
+
+        <div class="col" style="max-width:120px;">
+          <label for="cvv">CVV (3-digit code):</label>
+          <input id="cvv" name="cvv" type="text" maxlength="4" placeholder="123">
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- Terms -->
+    <div class="section" style="padding:14px;">
+      <div class="terms-row">
+        <input id="agree" type="checkbox" />
+        <label for="agree" class="small">I agree to the <a href="#" target="_blank">Terms and Conditions</a></label>
+      </div>
+      <div class="note">You must agree to the terms before submitting the registration.</div>
+    </div>
+
+    <div style="margin-top:12px;">
+      <button type="submit" class="btn">Complete Registration</button>
+    </div>
+  </form>
+
+  <script>
+    function onSubmit(e){
+      var agree = document.getElementById('agree');
+      if(!agree.checked){
+        alert('Please agree to the Terms and Conditions before submitting.');
+        return false;
+      }
+      // Normally here you'd do form validation or send via AJAX.
+      // For demo, prevent real submission and show a message:
+      e.preventDefault();
+      alert('Registration submitted. (Demo mode — no data sent)');
+      return false;
+    }
+  </script>
+</body>
+</html>
